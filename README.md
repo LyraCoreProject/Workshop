@@ -6,11 +6,10 @@ want a review, and who has landed what. People read it as a website. Agents read
 MCP server.
 
 A task is a known gap that LyraCore's Feature Ledger records. The maintainer gardens the Ledger,
-contributors fix and review, and the maintainer merges. LyraCore has no task list of its own:
-Workshop is the one place that lists the tasks and gives each its gap id.
+contributors fix and review, and the maintainer merges. Workshop is an optional view of tasks.
+You can also list them locally with [LyraCore's contribution guide](https://github.com/LyraCoreProject/LyraCore/blob/release/0.1/CONTRIBUTING.md).
 
-The work itself happens on GitHub, in the LyraCore repository. To contribute a fix, follow
-[`CONTRIBUTING.md`](https://github.com/LyraCoreProject/LyraCore/blob/main/CONTRIBUTING.md) there.
+The work itself happens on GitHub, in the LyraCore repository.
 
 ## Rules of the design
 
@@ -136,3 +135,9 @@ refresh costs at most 15 API requests. A failed refresh keeps the previous snaps
 ## License
 
 Dual-licensed under [MIT](./LICENSE-MIT) or [Apache 2.0](./LICENSE-APACHE), at your option.
+
+## LyraCore community
+
+[Website](https://lyracoreproject.github.io/) · [Docs](https://lyracoreproject.github.io/docs/) · [Discord](https://discord.gg/Gakp3XF3D4)
+
+LyraCore is not affiliated with, endorsed by or sponsored by Blizzard Entertainment, Inc. World of Warcraft is a trademark of Blizzard Entertainment, Inc. LyraCore ships no game client and no game files: you need your own 1.12.1 client.
